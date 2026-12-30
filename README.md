@@ -1,4 +1,4 @@
-# Pipeline for detecting rare variants associated with congenital diseases in Dogs. 🐕
+# RareDog: A pipeline for detecting rare variants associated with congenital diseases in Dogs. 🐕
 #### Author: Sofia Gamiño Estrada
 #### Affiliation: Laboratory of Mendelian Genomics and Precision Health, LIIGH UNAM.
 
