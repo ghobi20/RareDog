@@ -1,30 +1,31 @@
-include { AnnDatabaseDownload as AnnDatabaseDownload }                   from '/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/scripts/nextflow/custom_pipeline/modules/Data_Download/AnnDatabaseDownload.nf'
-include { VariantAnnotation_Individual as VariantAnnotation_Individual } from '/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/scripts/nextflow/custom_pipeline/modules/Annotation/VariantAnnotation_Individual.nf'
-include { Bcftools_Normalization as Bcftools_Normalization }             from '/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/scripts/nextflow/custom_pipeline/modules/vcf_manipulation/Bcftools_Normalization.nf'
-include { Bcftools_Filtration as Bcftools_Filtration }                   from '/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/scripts/nextflow/custom_pipeline/modules/vcf_manipulation/Bcftools_Filtration.nf'
-include { Bcftools_FinalStats as Bcftools_FinalStats }                   from '/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/scripts/nextflow/custom_pipeline/modules/vcf_manipulation/Bcftools_FinalStats.nf'
-include { Vcf4_to_Avinput_AllDogs as Vcf4_to_Avinput_AllDogs }           from '/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/scripts/nextflow/custom_pipeline/modules/vcf_manipulation/Vcf4_to_Avinput_AllDogs.nf'
-include { Vcf4_to_Avinput_CompleteFam as Vcf4_to_Avinput_CompleteFam }   from '/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/scripts/nextflow/custom_pipeline/modules/vcf_manipulation/Vcf4_to_Avinput_CompleteFam'
-include { Vcf4_to_Avinput_Individual as Vcf4_to_Avinput_Individual }     from '/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/scripts/nextflow/custom_pipeline/modules/vcf_manipulation/Vcf4_to_Avinput_Individual.nf'
-include { VariantQC_and_Filtering as VariantQC_and_Filtering }           from '/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/scripts/nextflow/custom_pipeline/modules/variant_analysis/VariantQC_and_Filtering.nf'
-include { SegregationAnalysis as SegregationAnalysis }                   from '/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/scripts/nextflow/custom_pipeline/modules/variant_analysis/SegregationAnalysis.nf'
-include { gVCF_Split as gVCF_Split }                                     from '/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/scripts/nextflow/custom_pipeline/modules/vcf_manipulation/gVCF_Split.nf'
-include { VariantAnnotation_Complete as VariantAnnotation_Family  }      from '/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/scripts/nextflow/custom_pipeline/modules/Annotation/VariantAnnotation_Complete.nf'
-include { VariantAnnotation_Complete as VariantAnnotation_AllDogs }      from '/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/scripts/nextflow/custom_pipeline/modules/Annotation/VariantAnnotation_Complete.nf'
-include { GT_Assignment_to_AnnVariants as GT_Assignment_to_AnnVariants } from '/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/scripts/nextflow/custom_pipeline/modules/Annotation/GT_Assignment_to_AnnVariants'
+include { AnnDatabaseDownload as AnnDatabaseDownload }                   from '/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/scripts/nextflow/RareDog/modules/Data_Download/AnnDatabaseDownload.nf'
+include { VariantAnnotation_Individual as VariantAnnotation_Individual } from '/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/scripts/nextflow/RareDog/modules/Annotation/VariantAnnotation_Individual.nf'
+include { HardFiltering_Indels as HardFiltering_Indels}                  from '/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/scripts/nextflow/RareDog/modules/vcf_manipulation/HardFiltering_Indels.nf'
+include { Bcftools_Normalization as Bcftools_Normalization }             from '/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/scripts/nextflow/RareDog/modules/vcf_manipulation/Bcftools_Normalization.nf'
+include { Bcftools_Filtration as Bcftools_Filtration }                   from '/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/scripts/nextflow/RareDog/modules/vcf_manipulation/Bcftools_Filtration.nf'
+include { Bcftools_FinalStats as Bcftools_FinalStats }                   from '/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/scripts/nextflow/RareDog/modules/vcf_manipulation/Bcftools_FinalStats.nf'
+include { Vcf4_to_Avinput_AllDogs as Vcf4_to_Avinput_AllDogs }           from '/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/scripts/nextflow/RareDog/modules/vcf_manipulation/Vcf4_to_Avinput_AllDogs.nf'
+include { Vcf4_to_Avinput_CompleteFam as Vcf4_to_Avinput_CompleteFam }   from '/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/scripts/nextflow/RareDog/modules/vcf_manipulation/Vcf4_to_Avinput_CompleteFam'
+include { Vcf4_to_Avinput_Individual as Vcf4_to_Avinput_Individual }     from '/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/scripts/nextflow/RareDog/modules/vcf_manipulation/Vcf4_to_Avinput_Individual.nf'
+include { VariantQC_and_Filtering as VariantQC_and_Filtering }           from '/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/scripts/nextflow/RareDog/modules/variant_analysis/VariantQC_and_Filtering.nf'
+include { SegregationAnalysis as SegregationAnalysis }                   from '/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/scripts/nextflow/RareDog/modules/variant_analysis/SegregationAnalysis.nf'
+include { gVCF_Split as gVCF_Split }                                     from '/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/scripts/nextflow/RareDog/modules/vcf_manipulation/gVCF_Split.nf'
+include { VariantAnnotation_Complete as VariantAnnotation_Family  }      from '/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/scripts/nextflow/RareDog/modules/Annotation/VariantAnnotation_Complete.nf'
+include { VariantAnnotation_Complete as VariantAnnotation_AllDogs }      from '/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/scripts/nextflow/RareDog/modules/Annotation/VariantAnnotation_Complete.nf'
+include { GT_Assignment_to_AnnVariants as GT_Assignment_to_AnnVariants } from '/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/scripts/nextflow/RareDog/modules/Annotation/GT_Assignment_to_AnnVariants'
 
 workflow {
 
-	// Variant annotation starts here
-
-	family_metadata_ch = channel.fromPath(params.Family_metadata)
+	main:
 
 	family_metadata_map = channel.fromPath(params.Family_metadata)
 				.splitCsv(header:true)
 				.map { row -> tuple(row.FAM_ID, row) }
 				.groupTuple()		
 
-        Bcftools_Normalization(channel.fromPath(params.refGenomePath), channel.fromPath(params.refGenomeIdxPath), channel.fromPath(params.GVcf_joint_path), channel.fromPath(params.GVcf_joint_idx_path))   
+        HardFiltering_Indels(channel.fromPath(params.GVcf_joint_path), channel.fromPath(params.GVcf_joint_idx_path))
+
+	Bcftools_Normalization(channel.fromPath(params.refGenomePath), channel.fromPath(params.refGenomeIdxPath), HardFiltering_Indels.out)   
 
         Bcftools_Filtration(Bcftools_Normalization.out)
 

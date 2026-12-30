@@ -6,7 +6,7 @@ process AnnDatabaseDownload{
         path("dog_ann_db")
 
         when:
-        parms.annDir = null
+        params.annDir == null
 
         script: 
         def Dog10k_AF
@@ -60,7 +60,6 @@ process AnnDatabaseDownload{
                 mv ${RefGenome}_canVAS_backbone_MAF.txt dog_ann_db
                 wget -O ${RefGenome}_canVAS_backbone_minorAllele.txt ${canVAS_backbone_minorAllele}
                 mv ${RefGenome}_canVAS_backbone_minorAllele.txt dog_ann_db
-        tuple val(fam), path(complete_avinput)
                 wget -O ${RefGenome}_canVAS_IMP_MAF.txt ${canVAS_IMP_MAF}
                 mv ${RefGenome}_canVAS_IMP_MAF.txt dog_ann_db
                 wget -O ${RefGenome}_canVAS_IMP_minorAllele.txt ${canVAS_IMP_minorAllele}

@@ -10,6 +10,6 @@ process Vcf4_to_Avinput_Individual {
 
         script:
         """
-        ${annovar_dir}/convert2annovar.pl -format vcf4old -allsample -withzyg -outfile ${fam} ${norm_filtered_GVcf}
+        ${annovar_dir}/convert2annovar.pl -format vcf4 -allsample -withzyg -outfile ${fam} ${norm_filtered_fam_gVCF}
         """
 }

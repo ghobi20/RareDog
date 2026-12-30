@@ -2,8 +2,7 @@ process Bcftools_Normalization {
         input:
         path(RefGenomeFile)
         path(RefGenomeFile_idx)
-        path(joined_GVcf)
-        path(joined_GVcf_idx)   
+	tuple path(joined_GVcf), path(joined_GVcf_idx)   
 
         output:
         tuple path("${joined_GVcf.simpleName}_norm.vcf.gz"), path("${joined_GVcf.simpleName}_norm.vcf.gz.csi")

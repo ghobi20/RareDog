@@ -1,9 +1,10 @@
 #Voy a ignorar los directorios work/ y results/ de los dos pipelines porque pesan demasiado. Solo me quedré con los scripts
 **/work
-custom_pipeline/results
-sarek/sarek_results
+RareDog/results
+sarek/results
 sarek/singularity_cache
-custom_pipeline/cache
+RareDog/cache
+**/report.html
 
 #También tengo que ignorar los cachés de nextflow
 **/.nextflow/

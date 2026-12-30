@@ -1,6 +1,6 @@
 {
 	"input": "datasheet.csv", 
-	"outdir": "sarek_results_1", 
+	"outdir": "results", 
 	"tools": "haplotypecaller",
 	"skip_tools": "mosdepth,haplotypecaller_filter,dnascope_filter", 
 	"split_fastq": 33918540, 
@@ -19,5 +19,6 @@
 	"known_indels_tbi": "/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/resources/known_variants/canFam4/Dog_10k/AutoAndXPAR.nonSNPs.filter.FILTERED.vcf.gz.tbi",
 	"known_snps": "/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/resources/known_variants/canFam4/Dog_10k/all_SNP.FILTERED.vcf.gz",
 	"known_snps_tbi": "/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/resources/known_variants/canFam4/Dog_10k/all_SNP.FILTERED.vcf.gz.tbi",
+	"known_snps_vqsr": "--resource:Dog10k,known=false,training=true,truth=true,prior=10.0 all_SNP.FILTERED.vcf.gz",
 	"save_reference": true
 }

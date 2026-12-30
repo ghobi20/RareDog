@@ -1,0 +1,12 @@
+{
+   "refGenomeBuild": "canFam4"
+   "annovar_dir": "/home/sgamino/annovar"
+   "annDatabaseDir": null
+   "Family_metadata": "/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/scripts/nextflow/RareDog/Family_Metadata.csv"
+   "GVcf_joint_path": "/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/scripts/nextflow/sarek/results/variant_calling/haplotypecaller/joint_variant_calling/joint_germline.vcf.gz"
+   "GVcf_joint_idx_path": "/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/scripts/nextflow/sarek/results/variant_calling/haplotypecaller/joint_variant_calling/joint_germline.vcf.gz.tbi"
+   "refGenomePath": "/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/resources/reference/canFam4/canFam4.fa"
+   "refGenomeIdxPath": "/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/resources/reference/canFam4.fa.fai"
+   "singularity_cache_dir": "/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/scripts/nextflow/RareDog/cache"
+}
+

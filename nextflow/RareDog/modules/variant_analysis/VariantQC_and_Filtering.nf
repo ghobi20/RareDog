@@ -11,6 +11,6 @@ process VariantQC_and_Filtering {
 
         script:
         """
-        /mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/scripts/nextflow/custom_pipeline/bin/Variants_qc_and_filtering.R ${Family_metadata} ${Anno_variants_complete} ${ind_ann_files} ${ind_av_files} ${ref_build}
+        /mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/scripts/nextflow/RareDog/bin/Variants_qc_and_filtering.R ${Family_metadata} ${Anno_variants_complete} ${ind_ann_files} ${ind_av_files} ${ref_build}
         """
 }

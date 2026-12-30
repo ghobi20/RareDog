@@ -1,0 +1,61 @@
+{
+  "sarek": {
+    "pipeline_route": "nf-core/sarek",
+    "revision": "3.10.0",
+    "profile": "singularity",
+    "config": "conf/sarek.config",
+    "params": {
+      "input": "samplesheet.csv",
+      "outdir": "resultados/sarek",
+      "genome": "CanFam4",
+      "tools": "haplotypecaller",
+      "skip_tools": "mosdepth,haplotypecaller_filter,dnascope_filter", 
+      "split_fastq": 33918540, 
+      "save_mapped": true,
+      "save_output_as_bam": true,
+      "trim_fastq": true,
+      "aligner": "bwa-mem", 
+      "save_mapped": true,
+      "save_output_as_bam": true,
+      "joint_germline": true,
+      "genome": null,
+      "fasta": "/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/resources/reference/canFam4/canFam4.fa",
+      "fasta_fai": "/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/resources/reference/canFam4/canFam4.fa.fai",
+      "dict": "/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/resources/reference/canFam4/canFam4.dict",     
+      "known_indels": "/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/resources/known_variants/canFam4/Dog_10k/AutoAndXPAR.nonSNPs.filter.FILTERED.vcf.gz",
+      "known_indels_tbi": "/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/resources/known_variants/canFam4/Dog_10k/AutoAndXPAR.nonSNPs.filter.FILTERED.vcf.gz.tbi",
+      "known_snps": "/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/resources/known_variants/canFam4/Dog_10k/all_SNP.FILTERED.vcf.gz",
+      "known_snps_tbi": "/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/resources/known_variants/canFam4/Dog_10k/all_SNP.FILTERED.vcf.gz.tbi",
+      "known_snps_vqsr": "--resource:Dog10k,known=false,training=true,truth=true,prior=10.0 all_SNP.FILTERED.vcf.gz",
+      "save_reference": true
+    },
+    "env": {
+      "SINGULARITY_CACHEDIR": "/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/scripts/nextflow/sarek/singularity_cache/cache",
+      "SINGULARITY_TMPDIR": "/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/scripts/nextflow/sarek/singularity_cache/tmp",
+      "NXF_SINGULARITY_CACHEDIR": "/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/scripts/nextflow/sarek/singularity_cache/nfx_cache"
+    }
+  },
+  "RareDog": {
+    "pipeline_route": "RareDog/RareDog.nf",
+    "revision": null,
+    "profile": "singularity",
+    "config": "conf/RareDog.config",
+    "vcf_param": "vcf",
+    "tbi_param": null,
+    "params": {
+      "outdir": "resultados/RareDog"
+      "refGenomeBuild": "canFam4"
+      "annovar_dir": "/home/sgamino/annovar"
+      "annDatabaseDir": null
+      "Family_metadata": "/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/scripts/nextflow/RareDog/Family_Metadata.csv"
+      "GVcf_joint_path": "/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/scripts/nextflow/sarek/results/variant_calling/haplotypecaller/joint_variant_calling/joint_germline.vcf.gz"
+      "GVcf_joint_idx_path": "/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/scripts/nextflow/sarek/results/variant_calling/haplotypecaller/joint_variant_calling/joint_germline.vcf.gz.tbi"
+      "refGenomePath": "/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/resources/reference/canFam4/canFam4.fa"
+      "refGenomeIdxPath": "/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/resources/reference/canFam4.fa.fai"
+      "singularity_cache_dir": "/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/scripts/nextflow/custom_pipeline/cache"
+    }
+    "env": {
+	"SINGULARITY_CACHEDIR": "/mnt/data/cgonzaga/sgamino/Dog_epilepsy_project/scripts/nextflow/RareDog/cache/singularity"
+    }
+  }
+}
